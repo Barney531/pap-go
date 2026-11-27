@@ -26,7 +26,8 @@
  font-family:Inter,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.45;padding:14px 18px}
 .pap-consent[hidden]{display:none}
 .pap-consent p{max-width:680px;margin:0 auto 8px}
-.pap-consent-btns{text-align:right}
+.pap-consent-btns{text-align:right;margin-bottom:40px!important}
+/* room for the "Powered by Netlify" badge (fixed, bottom right, free plan) so it never covers Accept */
 .pap-consent button{font:inherit;font-weight:700;border-radius:8px;padding:9px 18px;margin-left:8px;cursor:pointer;border:2px solid var(--teal);background:#fff;color:var(--teal)}
 .pap-consent button[data-pap-consent=accepted]{background:var(--teal);color:#fff}
 @media (max-width:480px){.pap{font-size:18px}.pap h1{font-size:27px}.pap .pap-stand{font-size:19px}.pap-btn{display:block}}
@@ -49,10 +50,10 @@
 <tr><td><code>pap_consent</code> (local storage)</td><td>Plain Answer Press</td><td>Remembers whether you pressed Accept or Reject, so we don't keep asking.</td><td>Strictly necessary</td></tr>
 <tr><td><code>zalb_…</code>, <code>ZCAMPAIGN_CSRF_TOKEN</code></td><td>Zoho (our email service)</td><td>Set only when you send the free-sample sign-up form, on Zoho's own website address, to route and protect the sign-up. Session only.</td><td>Strictly necessary</td></tr>
 </table>
-<p>Our pages are hosted on GitHub Pages, which doesn't set cookies, and we don't use any visit-counting service. Our fonts come from Google Fonts, which doesn't set cookies either.</p>
+<p>Our pages are hosted on Netlify, which doesn't set cookies. Our fonts come from Google Fonts, which doesn't set cookies either. We count visits with Cloudflare Web Analytics, which sets no cookies and stores nothing on your device; it gives us totals only (how many visits, which pages, where visitors came from).</p>
 
 <h2>Advertising cookies (only if you press Accept)</h2>
-<p>On our book and kit pages we use the Meta pixel (Facebook and Instagram) to see which of our ads lead to visits and buy clicks. It loads <strong>only if you press “Accept”</strong>. If you press “Reject” or make no choice, none of these are set.</p>
+<p>On our book, kit and free-sample pages we use the Meta pixel (Facebook and Instagram) to see which of our ads lead to visits and buy clicks. It loads <strong>only if you press “Accept”</strong>. If you press “Reject” or make no choice, none of these are set.</p>
 <table class="pap-table">
 <tr><th>Name</th><th>Set by</th><th>What it does</th><th>Lasts</th></tr>
 <tr><td><code>_fbp</code></td><td>Meta, on our site</td><td>Recognises your browser between visits so Meta can tell us which ads led to a visit or a buy click.</td><td>90 days</td></tr>
@@ -67,7 +68,7 @@
 <div class="pap-sources"><p>Plain Answer Press · <a href="mailto:hello@plainanswerpress.com">hello@plainanswerpress.com</a> · <a href="/privacy">Privacy</a> · <a href="/cookies">Cookies</a> · <a href="#" data-pap-cookie-settings>Cookie settings</a></p></div></div>
 
 <div class="pap-consent" role="dialog" aria-label="Cookie choice" hidden>
-<p>We use a few cookies to keep this page secure and count visits. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
+<p>We count visits without cookies and only store your cookie choice. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
 <p class="pap-consent-btns"><button type="button" data-pap-consent="rejected">Reject</button> <button type="button" data-pap-consent="accepted">Accept</button></p>
 </div>
 <script>
@@ -79,4 +80,4 @@
  document.querySelectorAll('[data-pap-cookie-settings]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();b.hidden=false;});});
 })();
 </script>
-</div></body></html>
+</div><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e2e90f5dcd50448686029122b3a7239b"}'></script></body></html>

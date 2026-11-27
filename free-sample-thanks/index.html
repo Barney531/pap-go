@@ -26,7 +26,8 @@
  font-family:Inter,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.45;padding:14px 18px}
 .pap-consent[hidden]{display:none}
 .pap-consent p{max-width:680px;margin:0 auto 8px}
-.pap-consent-btns{text-align:right}
+.pap-consent-btns{text-align:right;margin-bottom:40px!important}
+/* room for the "Powered by Netlify" badge (fixed, bottom right, free plan) so it never covers Accept */
 .pap-consent button{font:inherit;font-weight:700;border-radius:8px;padding:9px 18px;margin-left:8px;cursor:pointer;border:2px solid var(--teal);background:#fff;color:var(--teal)}
 .pap-consent button[data-pap-consent=accepted]{background:var(--teal);color:#fff}
 @media (max-width:480px){.pap{font-size:18px}.pap h1{font-size:27px}.pap .pap-stand{font-size:19px}.pap-btn{display:block}}
@@ -70,7 +71,7 @@
 </div>
 
 <div class="pap-consent" role="dialog" aria-label="Cookie choice" hidden>
-<p>We use a few cookies to keep this page secure and count visits. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
+<p>We count visits without cookies and only store your cookie choice. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
 <p class="pap-consent-btns"><button type="button" data-pap-consent="rejected">Reject</button> <button type="button" data-pap-consent="accepted">Accept</button></p>
 </div>
 <script>
@@ -99,4 +100,4 @@
 (function(){var sent=false;function lead(){if(sent||!window.fbq||!window.papConsentGiven||!papConsentGiven())return;sent=true;fbq('track','Lead',{content_name:'Free sample'});}
  setTimeout(lead,800);window.addEventListener('pap-consent',function(e){if(e.detail==='accepted')setTimeout(lead,800);});})();
 </script>
-</div></body></html>
+</div><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e2e90f5dcd50448686029122b3a7239b"}'></script></body></html>

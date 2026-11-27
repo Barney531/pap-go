@@ -26,7 +26,8 @@
  font-family:Inter,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.45;padding:14px 18px}
 .pap-consent[hidden]{display:none}
 .pap-consent p{max-width:680px;margin:0 auto 8px}
-.pap-consent-btns{text-align:right}
+.pap-consent-btns{text-align:right;margin-bottom:40px!important}
+/* room for the "Powered by Netlify" badge (fixed, bottom right, free plan) so it never covers Accept */
 .pap-consent button{font:inherit;font-weight:700;border-radius:8px;padding:9px 18px;margin-left:8px;cursor:pointer;border:2px solid var(--teal);background:#fff;color:var(--teal)}
 .pap-consent button[data-pap-consent=accepted]{background:var(--teal);color:#fff}
 @media (max-width:480px){.pap{font-size:18px}.pap h1{font-size:27px}.pap .pap-stand{font-size:19px}.pap-btn{display:block}}
@@ -48,15 +49,15 @@
 <p>Questions or requests: <a href="mailto:hello@plainanswerpress.com">hello@plainanswerpress.com</a>.</p>
 
 <h2>What we collect</h2>
-<p><strong>When you visit a page.</strong> Our site host (GitHub) automatically receives technical details: your IP address, browser and device type, the page you asked for and the page that sent you here. It uses them to deliver the page and keep its service secure, and doesn't set cookies. Our pages also load fonts from Google Fonts, which receives your IP address and browser details to send the font files. See our <a href="/cookies">cookie notice</a> for what is stored on your device.</p>
-<p><strong>If you agree to advertising cookies.</strong> Only if you press “Accept” on our book and kit pages, the Meta pixel (from Meta, which runs Facebook and Instagram) records that you visited, whether you pressed a buy button and whether you signed up for the free sample, so we can see which of our ads work. Meta receives your IP address, browser details, the page address and, if you're logged in to Facebook or Instagram, can link the visit to your account. Meta and we are jointly responsible for collecting and sending this data; Meta then handles it under <a href="https://www.facebook.com/privacy/policy/" rel="noopener">its own privacy policy</a>. If you press “Reject” or make no choice, the Meta pixel doesn't load.</p>
+<p><strong>When you visit a page.</strong> Our site host (Netlify) automatically receives technical details: your IP address, browser and device type, the page you asked for and the page that sent you here. It uses them to deliver the page and keep its service secure, and doesn't set cookies. Our pages also load fonts from Google Fonts, which receives your IP address and browser details to send the font files. To count visits we use Cloudflare Web Analytics, which receives your IP address, browser details, the page address and the page that sent you here, and gives us totals only. It sets no cookies and doesn't recognise you between visits. See our <a href="/cookies">cookie notice</a> for what is stored on your device.</p>
+<p><strong>If you agree to advertising cookies.</strong> Only if you press “Accept” on our book, kit and free-sample pages, the Meta pixel (from Meta, which runs Facebook and Instagram) records that you visited, whether you pressed a buy button and whether you signed up for the free sample, so we can see which of our ads work. Meta receives your IP address, browser details, the page address and, if you're logged in to Facebook or Instagram, can link the visit to your account. Meta and we are jointly responsible for collecting and sending this data; Meta then handles it under <a href="https://www.facebook.com/privacy/policy/" rel="noopener">its own privacy policy</a>. If you press “Reject” or make no choice, the Meta pixel doesn't load.</p>
 <p><strong>When you buy.</strong> Checkout is on Whop, which takes the payment and handles your card details under <a href="https://whop.com/privacy/" rel="noopener">its own privacy policy</a>. We never see your card details. Whop shares your name, email address and order with us so we can deliver your purchase and help if something goes wrong.</p>
-<p><strong>When you ask for the free sample.</strong> We collect your first name and email address, and record that you agreed to receive our emails, when, and from which page. We use them to send you the sample and up to five short emails over two weeks, then the occasional note when we publish something new. Every email has a one-click unsubscribe link. Our emails contain a tiny image and tracked links, which tell us whether an email was opened and which links were clicked, so we can see which emails are useful.</p>
+<p><strong>When you ask for the free sample.</strong> We collect your first name and email address, and record that you agreed to receive our emails, when, and from which page. We use them to send you the sample and up to five short emails over two weeks, then the occasional note when we publish something new. Every email has a one-click unsubscribe link. The links in our emails are tracked, so we can see which links you click and which emails are useful. We don't track whether you open an email.</p>
 <p><strong>When you email us.</strong> We use your email address and message to reply.</p>
 
 <h2>Why we use it</h2>
 <ul>
-<li><strong>To run the site, keep it secure and count visits:</strong> our legitimate interest in a working, safe site.</li>
+<li><strong>To run the site, keep it secure and count visits (without cookies):</strong> our legitimate interest in a working, safe site and knowing how many people reach it.</li>
 <li><strong>To deliver what you bought and support you:</strong> to carry out our contract with you.</li>
 <li><strong>To keep tax and accounting records:</strong> a legal obligation.</li>
 <li><strong>Free-sample emails:</strong> only with your consent, given by ticking the box on the sign-up form. You can withdraw it at any time by unsubscribing or emailing us.</li>
@@ -65,7 +66,7 @@
 <p>We don't sell your information, and we don't use it to make automated decisions about you.</p>
 
 <h2>Who else handles it</h2>
-<p>Companies that provide services to us, each only for that service: GitHub (hosting these pages), Google (font files), Zoho (stores free-sample sign-ups and sends our emails through Zoho Campaigns, and runs our mailbox through Zoho Mail, using its UK data centre), Whop (checkout and delivery), and Meta (advertising measurement, only if you press Accept). Some are based in, or store data in, the United States. Where that happens, the transfer is covered by the UK's approved safeguards, such as the UK–US data bridge or standard contract clauses.</p>
+<p>Companies that provide services to us, each only for that service: Netlify (hosting these pages), Cloudflare (counting visits, without cookies), Google (font files), Zoho (stores free-sample sign-ups and sends our emails through Zoho Campaigns, and runs our mailbox through Zoho Mail, using its UK data centre), Whop (checkout and delivery), and Meta (advertising measurement, only if you press Accept). Some are based in, or store data in, the United States. Where that happens, the transfer is covered by the UK's approved safeguards, such as the UK–US data bridge or standard contract clauses.</p>
 
 <h2>How long we keep it</h2>
 <p>Visit data is kept by our providers for their standard periods. Order records are kept for as long as tax law requires, usually six years. Emails are kept while we're helping you, then deleted when no longer needed. Free-sample sign-ups are kept while you're subscribed. If you unsubscribe, we delete your details within three months, except your email address, which we keep on a “do not email” list so we never email you again by mistake.</p>
@@ -76,7 +77,7 @@
 <div class="pap-sources"><p>Plain Answer Press · <a href="mailto:hello@plainanswerpress.com">hello@plainanswerpress.com</a> · <a href="/privacy">Privacy</a> · <a href="/cookies">Cookies</a> · <a href="#" data-pap-cookie-settings>Cookie settings</a></p></div></div>
 
 <div class="pap-consent" role="dialog" aria-label="Cookie choice" hidden>
-<p>We use a few cookies to keep this page secure and count visits. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
+<p>We count visits without cookies and only store your cookie choice. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
 <p class="pap-consent-btns"><button type="button" data-pap-consent="rejected">Reject</button> <button type="button" data-pap-consent="accepted">Accept</button></p>
 </div>
 <script>
@@ -88,4 +89,4 @@
  document.querySelectorAll('[data-pap-cookie-settings]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();b.hidden=false;});});
 })();
 </script>
-</div></body></html>
+</div><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e2e90f5dcd50448686029122b3a7239b"}'></script></body></html>

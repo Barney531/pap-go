@@ -26,7 +26,8 @@
  font-family:Inter,'Segoe UI',Arial,sans-serif;font-size:15px;line-height:1.45;padding:14px 18px}
 .pap-consent[hidden]{display:none}
 .pap-consent p{max-width:680px;margin:0 auto 8px}
-.pap-consent-btns{text-align:right}
+.pap-consent-btns{text-align:right;margin-bottom:40px!important}
+/* room for the "Powered by Netlify" badge (fixed, bottom right, free plan) so it never covers Accept */
 .pap-consent button{font:inherit;font-weight:700;border-radius:8px;padding:9px 18px;margin-left:8px;cursor:pointer;border:2px solid var(--teal);background:#fff;color:var(--teal)}
 .pap-consent button[data-pap-consent=accepted]{background:var(--teal);color:#fff}
 @media (max-width:480px){.pap{font-size:18px}.pap h1{font-size:27px}.pap .pap-stand{font-size:19px}.pap-btn{display:block}}
@@ -75,7 +76,7 @@
 <div><input type="text" placeholder="First name" name="FIRSTNAME" id="FIRSTNAME" autocomplete="given-name" required></div>
 <label for="EMBED_FORM_EMAIL_LABEL">Email</label>
 <div><input type="email" placeholder="you@example.com" name="CONTACT_EMAIL" id="EMBED_FORM_EMAIL_LABEL" autocomplete="email" required></div>
-<label class="pap-optin"><input type="checkbox" id="papConsent"> <span>Yes, send me the free sample, five short emails over two weeks about money talks for couples (including our book and kit), and the occasional note when we publish something new. I can unsubscribe any time.</span></label>
+<label class="pap-optin"><input type="checkbox" id="papConsent"> <span>Yes, send me the free sample, five short emails over two weeks about money talks for couples (including our book and kit), and the occasional note when we publish something new. We'll see which links you click. I can unsubscribe any time.</span></label>
 <p class="pap-optin-err" id="papFormErr" role="alert" hidden></p>
 <div><input type="submit" name="SIGNUP_SUBMIT_BUTTON" id="zcWebOptin" value="Send me the free sample"></div>
 <input type="hidden" name="submitType" value="optinCustomView"><input type="hidden" name="emailReportId" value="">
@@ -109,7 +110,7 @@ c.addEventListener('change',function(){if(c.checked)e.hidden=true;});})();</scri
 </div>
 
 <div class="pap-consent" role="dialog" aria-label="Cookie choice" hidden>
-<p>We use a few cookies to keep this page secure and count visits. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
+<p>We count visits without cookies and only store your cookie choice. With your OK, we'd also use advertising cookies to see which ads work. <a href="/cookies">More about cookies</a></p>
 <p class="pap-consent-btns"><button type="button" data-pap-consent="rejected">Reject</button> <button type="button" data-pap-consent="accepted">Accept</button></p>
 </div>
 <script>
@@ -135,4 +136,4 @@ c.addEventListener('change',function(){if(c.checked)e.hidden=true;});})();</scri
   if(ev.ctrlKey||ev.metaKey||ev.shiftKey||a.target==='_blank')return;ev.preventDefault();var h=a.href;setTimeout(function(){location.href=h;},300);});});
 })();
 </script>
-</div></body></html>
+</div><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e2e90f5dcd50448686029122b3a7239b"}'></script></body></html>
