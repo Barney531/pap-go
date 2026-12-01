@@ -89,7 +89,8 @@
 <iframe name="_zcSignup" id="papZcFrame" title="Sign-up" style="display:none" aria-hidden="true"></iframe>
 <script>(function(){var f=document.getElementById('zcampaignOptinForm'),b=document.getElementById('zcWebOptin'),c=document.getElementById('papConsent'),
 n=document.getElementById('FIRSTNAME'),m=document.getElementById('EMBED_FORM_EMAIL_LABEL'),e=document.getElementById('papFormErr'),fr=document.getElementById('papZcFrame'),
-sent=false,THANKS='/free-sample-thanks';
+sent=false,src=(new URLSearchParams(location.search).get('utm_source')||'').toLowerCase().replace(/[^a-z0-9-]/g,'').slice(0,20),
+THANKS='/free-sample-thanks/'+(src?src+'/':'');  /* source in the path so Cloudflare counts sign-ups per source without cookies (30 Nov) */
 function err(t,el){e.textContent=t;e.hidden=false;if(el)el.focus();}
 /* Zoho's "No Script" form: a plain POST into the hidden frame named _zcSignup, so no popup opens. Zoho drops sign-ups that
    still carry zc_spmSubmit (bots that don't run scripts), so it is removed just before sending, as Zoho's own code does.
